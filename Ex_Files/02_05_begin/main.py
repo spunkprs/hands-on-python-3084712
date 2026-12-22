@@ -16,5 +16,7 @@ elif current_env == STAGING:
     print("Staging environment")
 elif current_env in [CODE_SPACE, LOCAL]:
     print("Codespace or local environment")
+elif current_env in CODE_SPACE: #Substring check
+    print("codespace environment")    
 else:
     print("Unknown environment")
